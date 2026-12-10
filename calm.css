@@ -27,4 +27,6 @@ nav a {
   transition: background 0.2s, border-color 0.2s;
 }
 nav a:hover { background: #161a1f; border-color: #4a5560; }
+[hidden] { display: none !important; }
+.hint { color: #7d8794; font-size: 0.85rem; margin: 0; }
 .note { color: #5e6873; font-size: 0.9rem; margin-top: 1.5rem; }
