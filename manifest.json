@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "X Calm Mode",
+  "version": "1.0.0",
+  "description": "Xのホーム（タイムライン）とXロゴを隠し、ホームを開いたら静かなページに差し替えます。",
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "css": ["hide.css"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["calm.html", "calm.css"],
+      "matches": ["https://x.com/*", "https://twitter.com/*"]
+    }
+  ]
+}

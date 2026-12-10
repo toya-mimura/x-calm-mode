@@ -1,0 +1,10 @@
+/* 左パネルの「ホーム」リンク */
+a[data-testid="AppTabBar_Home_Link"],
+a[href="/home"][role="link"] {
+  display: none !important;
+}
+
+/* 左上の X ロゴ（クリックするとホームへ飛ぶ） */
+header h1[role="heading"] {
+  display: none !important;
+}
