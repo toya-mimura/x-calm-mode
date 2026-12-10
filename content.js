@@ -30,7 +30,7 @@
   const findHandle = () => {
     const link = document.querySelector('a[data-testid="AppTabBar_Profile_Link"]');
     if (!link) return null;
-    const path = new URL(link.href).pathname; // 例: "/toya4tech"
+    const path = new URL(link.href).pathname; // 例: "/elonmusk"
     const handle = path.split("/")[1];
     return /^[A-Za-z0-9_]{1,15}$/.test(handle) ? handle : null;
   };
